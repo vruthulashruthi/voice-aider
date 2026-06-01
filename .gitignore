@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+workspace/
+transcription.log
+clean.log
+workspace/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+transcription.log
+clean.log
+*.wav
+.env

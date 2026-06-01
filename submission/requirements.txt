@@ -1,0 +1,8 @@
+aider-chat
+openai-whisper
+sounddevice
+soundfile
+pynput
+numpy
+scipy
+groq
